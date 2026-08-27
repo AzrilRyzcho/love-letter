@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10 Reasons Why I Love You 💙</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="blur-in-start">
+
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <div id="floating-bg"></div>
+
+  <!-- titik navigasi di atas: halaman 3 dari 4 -->
+  <nav class="page-nav" aria-label="Page navigation">
+    <a href="index.html" title="Welcome"></a>
+    <a href="gallery.html" title="Moments"></a>
+    <a href="reasons.html" class="active" title="10 Reasons"></a>
+    <a href="letter.html" title="Birthday Letter"></a>
+  </nav>
+
+  <!-- ================================================================
+       HALAMAN 3 — 10 REASONS WHY I LOVE YOU
+  ================================================================= -->
+  <section id="reasons-page" class="page">
+    <div class="section-header">
+      <div class="hero-tape-tag" style="margin-bottom: 10px;">
+        <span class="tape-left"></span>
+        <span class="tape-text">alasan aku sayang kamu 🩷</span>
+        <span class="tape-right"></span>
+      </div>
+      <h2 class="reasons-heading">10 reasons why i love you <span class="heart">💙</span></h2>
+      <p class="reasons-sub">tap foto buat lihat lebih besar • tap alasan buat kasih heart</p>
+    </div>
+
+    <!-- ============================================================
+         BARIS FOTO GANTUNG (ala jemuran dengan fairy lights)
+    ============================================================ -->
+    <div class="clothesline-wrap">
+      <div class="fairy-lights">
+        <span class="bulb"></span>
+        <span class="bulb"></span>
+        <span class="bulb"></span>
+        <span class="bulb"></span>
+        <span class="bulb"></span>
+        <span class="bulb"></span>
+        <span class="bulb"></span>
+        <span class="bulb"></span>
+      </div>
+      <div class="clothesline-rope"></div>
+
+      <div class="hanging-photos">
+        <div class="hang-photo" style="--tilt:-6deg; --drop:6px;">
+          <div class="clip clip-pink"></div>
+          <div class="mini-photo-frame frame-pink">
+            <img src="photos/reason1.jpg" alt="reason photo 1">
+          </div>
+        </div>
+
+        <div class="hang-photo" style="--tilt:4deg; --drop:18px;">
+          <div class="clip clip-blue"></div>
+          <div class="mini-photo-frame frame-blue">
+            <img src="photos/reason2.jpg" alt="reason photo 2">
+          </div>
+        </div>
+
+        <div class="hang-photo" style="--tilt:-3deg; --drop:2px;">
+          <div class="clip clip-lavender"></div>
+          <div class="mini-photo-frame frame-lavender">
+            <img src="photos/reason3.jpg" alt="reason photo 3">
+          </div>
+        </div>
+
+        <div class="hang-photo" style="--tilt:5deg; --drop:14px;">
+          <div class="clip clip-pink"></div>
+          <div class="mini-photo-frame frame-pink">
+            <img src="photos/reason4.jpg" alt="reason photo 4">
+          </div>
+        </div>
+
+        <div class="hang-photo" style="--tilt:-5deg; --drop:8px;">
+          <div class="clip clip-blue"></div>
+          <div class="mini-photo-frame frame-blue">
+            <img src="photos/reason5.jpg" alt="reason photo 5">
+          </div>
+        </div>
+
+        <div class="hang-photo" style="--tilt:3deg; --drop:20px;">
+          <div class="clip clip-lavender"></div>
+          <div class="mini-photo-frame frame-lavender">
+            <img src="photos/reason6.jpg" alt="reason photo 6">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         KONTAINER PASTEL BLUE — 10 ALASAN
+    ============================================================ -->
+    <div class="reasons-box-wrap">
+
+      <!-- GIF melayang di pojok kotak -->
+      <div class="reasons-corner-gif">
+        <img src="assets/gif2.gif" alt="cute decoration gif">
+      </div>
+
+      <div class="reasons-box" id="reasonsBox">
+
+        <div class="reasons-toolbar">
+          <div class="reasons-search-wrap">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="reasonSearch" placeholder="Search reasons..." aria-label="Search reasons">
+          </div>
+          <button id="toggleScrollBtn" class="scroll-toggle-btn" title="Pause / Play auto scroll">
+            <span class="scroll-state-icon">⏸️</span>
+            <span class="scroll-state-text">Auto Scroll</span>
+          </button>
+        </div>
+
+        <!-- GIF kecil di atas daftar -->
+        <div class="reasons-gif-top">
+          <img src="assets/gif1.gif" alt="cute gif">
+        </div>
+
+        <ol class="reasons-list" id="reasonsList">
+        <li>reason 1</li>
+        <li>reason 2</li>
+        <li>reason 3</li>
+        <li>reason 4</li>
+        <li>reason 5</li>
+        <li>reason 6</li>
+        <li>reason 7</li>
+        <li>reason 8</li>
+        <li>reason 9</li>
+        <li>reason 10</li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- tombol pindah halaman -->
+    <div class="page-buttons">
+      <a href="gallery.html" class="nav-btn secondary">← balik dulu</a>
+      <a href="letter.html" class="nav-btn-next" id="nextPageBtn2">
+        <span class="next-label">udah dibaca semua?</span>
+        <span class="next-sub">ada surat buat kamu 💌</span>
+        <span class="next-arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       LIGHTBOX — muncul pas foto gantung di klik
+  ============================================================ -->
+  <div class="lightbox-overlay" id="lightboxOverlay">
+    <button class="lightbox-close" id="lightboxClose" aria-label="close">✕</button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="enlarged photo">
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="js/reasons.js"></script>
+</body>
+</html>
